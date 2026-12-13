@@ -66,3 +66,4 @@ The grid stays locked to host tempo, so mapped time and volume motions stretch w
 Gross Beat is a product of Image Line. Windows is a trademark of Microsoft Corporation. All other product names and trademarks belong to their respective owners.
 
 <!-- m:2e02dd454d -->
+
